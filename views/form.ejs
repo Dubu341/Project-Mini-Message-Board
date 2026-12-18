@@ -1,17 +1,29 @@
-<html>
+<!DOCTYPE html>
   <head>
     <title>New message</title>
+    <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
     <h2>New message</h2>
-    <form action="/new" method="post">
+    <form class="message-form" action="/new" method="post">
       <label for="messageUser">
         <span>Name:</span>
-        <input type="text" id="messageUser" name="messageUser" required />
+        <input
+          type="text"
+          id="messageUser"
+          name="messageUser"
+          maxlength="16"
+          required
+        />
       </label>
       <label for="messageText">
         <span>Message:</span>
-        <input type="text" name="messageText" id="messageText" required />
+        <textarea
+          name="messageText"
+          id="messageText"
+          maxlength="250"
+          required
+        /></textarea>
       </label>
       <button type="submit">Send</button>
     </form>
