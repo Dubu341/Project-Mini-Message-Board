@@ -1,0 +1,20 @@
+<html>
+  <head>  
+    <title>Message board</title>
+  </head>
+  <body>
+    <p><%=title%></p>
+    <a href="/new">Add a message</a>
+
+<ul>
+    
+  <% messages.forEach((message) => { %>
+  <li>
+    <p>Name: <%=  message.user %></p>
+    <p>Message:  <%=  message.text %></p> 
+    <p>Date:  <%=  formatDate(message.added) %></p>
+</li>
+  <% }); %>
+</ul>
+  </body>
+</html>
