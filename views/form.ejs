@@ -1,0 +1,20 @@
+<html>
+  <head>
+    <title>New message</title>
+  </head>
+  <body>
+    <h2>New message</h2>
+    <form action="/new" method="post">
+      <label for="messageUser">
+        <span>Name:</span>
+        <input type="text" id="messageUser" name="messageUser" required />
+      </label>
+      <label for="messageText">
+        <span>Message:</span>
+        <input type="text" name="messageText" id="messageText" required />
+      </label>
+      <button type="submit">Send</button>
+    </form>
+    <a href="/">Go back</a>
+  </body>
+</html>
