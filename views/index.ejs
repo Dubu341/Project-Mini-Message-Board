@@ -11,7 +11,7 @@
     
   <% messages.forEach((message) => { %>
   <li class="message-card">
-    <p class="message-user"><%=  message.user %> says</p>
+    <p class="message-user"><%=  message.username %> says</p>
     <p class="message-text"><%=  message.text %></p> 
     <p class="message-date"><%=  formatDate(message.added) %></p>
 </li>
