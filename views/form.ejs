@@ -5,6 +5,7 @@
   </head>
   <body>
     <h2>New message</h2>
+    <%- include("partials/errors.ejs") %>
     <form class="message-form" action="/new" method="post">
       <label for="username">
         <span>Name:</span>
@@ -13,6 +14,7 @@
           id="username"
           name="username"
           maxlength="16"
+          value="<%= locals.values?.username %>"
           required
         />
       </label>
@@ -23,7 +25,7 @@
           id="text"
           maxlength="250"
           required
-        /></textarea>
+        /><%= locals.values?.text %></textarea>
       </label>
       <button type="submit">Send</button>
     </form>

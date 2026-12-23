@@ -1,6 +1,8 @@
 const express = require("express");
 const app = express();
 const path = require("node:path");
+
+
 const assetsPath = path.join(__dirname, "public");
 const indexRouter = require("./routes/index");
 const newMessageRouter = require("./routes/new");
